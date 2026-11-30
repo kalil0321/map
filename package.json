@@ -38,7 +38,7 @@
     "remark-gfm": "^4.0.1",
     "supercluster": "^8.0.1",
     "tailwind-merge": "^3.4.0",
-    "zod": "^4.2.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@react-grab/claude-code": "^0.0.91",
